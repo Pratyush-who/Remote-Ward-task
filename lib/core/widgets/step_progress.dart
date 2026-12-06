@@ -28,7 +28,7 @@ class StepProgress extends StatelessWidget {
                     tween: Tween(end: i <= current ? 1 : 0),
                     duration: AppMotion.slow,
                     curve: AppMotion.curve,
-                    builder: (_, v, __) => Container(
+                    builder: (_, v, _) => Container(
                       height: 4,
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(2),
